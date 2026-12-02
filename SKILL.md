@@ -87,7 +87,7 @@ Open `<shelf>/README.md` (the shelf's table of contents; the top `README.md` lis
 
 - Add one line to `<shelf>/README.md`, under its topic: `- YYYY-MM-DD · [Title](file.md) — one line on what it holds`. A new shelf: make its README, and add the shelf to the top `README.md`.
 - In the session log, link it under its Key Learning with `see notes:`.
-- **GitHub:** the personal folder is the private repo `quicksketcherz/knowledge-logs-JB`; commit and push it with the sl + dn. The work folder: ask "ok to push this to GitHub?" every time (no work repo yet; some work knowledge must stay in Dropbox).
+- **GitHub:** the personal folder is the private repo `quicksketcherz/knowledge-logs-JB`; push it only when something worth sharing changed, not at every sl + dn (`references/filing-card.md`, 2026-11-24). The work folder: ask "ok to push this to GitHub?" every time (no work repo yet; some work knowledge must stay in Dropbox).
 
 **Logs written after the session log:** same stamp, then add the `see notes:` line to the session log with "(added post-session)".
 

@@ -55,6 +55,15 @@ def hm(minutes):
     return f"{h}hr{m:02d}min" if h else f"{m}min"
 
 
+def bucket(minutes):
+    """The daily note's duration: nearest friendly bucket (10 · 20 · 30 · 1hr · 1hr30min · 2hr ...), ties round up.
+    Rule: daily-notes-companion/references/filing.md -> Duration rounding. The start and end times stay exact."""
+    opts = [10, 20, 30] + list(range(60, 24 * 60 + 1, 30))
+    best = min(opts, key=lambda o: (abs(o - minutes), -o))
+    h, m = divmod(best, 60)
+    return (f"{h}hr" + (f"{m}min" if m else "")) if h else f"{m}min"
+
+
 def main():
     args = [a for a in sys.argv[1:] if a != "--out"]
     out_dir = None
@@ -97,8 +106,8 @@ def main():
     print(f"jsonl: {path}")
     print(f"start stamp: {times[0].strftime('%Y-%m-%d-%H%M')}")
     print("blocks: " + " · ".join(f"{a:%H%M}-{b:%H%M}" for a, b in blocks))
-    print(f"time line: {times[0]:%H%M}-{times[-1]:%H%M}-{hm(active)} "
-          f"(active, {len(blocks)} block{'s' if len(blocks) > 1 else ''} · {hm(span)} span)")
+    print(f"time line: {times[0]:%H%M}-{times[-1]:%H%M}-{bucket(active)} "
+          f"(rounded; exact {hm(active)} active, {len(blocks)} block{'s' if len(blocks) > 1 else ''} · {hm(span)} span)")
     for a, b in gaps:
         print(f"ask: quiet {a:%H%M}-{b:%H%M} ({hm((b - a).total_seconds() / 60)}) — away, or working off-screen?")
     print(f"captures: {len(captures)}")

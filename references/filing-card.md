@@ -9,7 +9,9 @@ Like the camera report at wrap: one short sheet, not the whole binder. Read this
 ```bash
 python3 ~/.claude/skills/session-log-companion/scripts/filing_facts.py <this chat's jsonl> --out <log folder>/attachments
 ```
-It gives the start stamp, the time line (active blocks, gaps over 30 min to ask about), every `note.` / `fleet` capture, and saves the screenshots. Leave out `--out` when it says `screenshots: 0` on a first run without it. Rename saved images `NN-short-descriptor-TERM.ext`; delete any from another project. In the same message: `TZ="America/Toronto" date`, and `cat` the things-to-do note and call sheet (`START-HERE.md`) you'll touch.
+It gives the start stamp, the time line (the duration is already rounded to the friendly bucket, 50min → 1hr; use it as printed; active blocks, gaps over 30 min to ask about), every `note.` / `fleet` capture, and saves the screenshots. Leave out `--out` when it says `screenshots: 0` on a first run without it. Rename saved images `NN-short-descriptor-TERM.ext`; delete any from another project. In the same message: `TZ="America/Toronto" date`, and `cat` the things-to-do note and call sheet (`START-HERE.md`) you'll touch.
+
+**Check the open to-do items against the files.** Before the closing question, look for each open item on disk and show a short "still missing" list, so a forgotten deliverable shows up before filing. *(2026-10-23, LILLY2026: the floor mat showed up only after filing; Johno: "how come i didnt ask u to check what else im missing".)*
 
 ## 1b. Knowledge logs: never skip this step
 
@@ -57,8 +59,12 @@ Add `**see next:** \`<things-to-do note>\`` only when one was made or added to. 
 
 In the same message: tick or add the things-to-do items (`✅ YYYY-MM-DD`, update `status:`, add a `see notes:` line to this worksession), rewrite the call sheet's lines, then commit and push the repos touched.
 
-**Every library touched gets pushed to both GitHubs, personal first** (2026-11-23, Johno: "personal is 1st then the work copies them so they are synced"). One folder per library on disk, the only place to edit: the consoles (`000 - MediaLab Projects/Resources/consoles-JB/`), the replicators (`idocs26/resources/replicator-JB/`, `idocs26_for_work/resources/replicator-for-work-JB/`), the knowledge logs, the skills, the word lists (`idocs26/resources/terms-and-phrases-JB/`). Commit in each, then one call pushes them all:
+**Push only when something worth sharing changed** (2026-11-24, Johno: "the push only happens when something is relevant to be pushed … the last 2 sessions it was just still starting, figuring it out"). Worth sharing = a console tuned and working, a fixed packet, a new module, a skill or rule that got better, something figured out. **Not worth it:** a first rough build, a session of exploring, or a session end by itself. Nothing worth sharing → say nothing about GitHub, never try a push. Unsure → ask in one line. A work knowledge log still asks "ok to push?" first.
+
+**When something is worth sharing, push to both GitHubs, personal first** (2026-11-23, Johno: "personal is 1st then the work copies them so they are synced"). One folder per library on disk, the only place to edit: the consoles (`000 - MediaLab Projects/Resources/consoles-JB/`), the replicators (`idocs26/resources/replicator-JB/`, `idocs26_for_work/resources/replicator-for-work-JB/`), the knowledge logs, the skills, the word lists (`idocs26/resources/terms-and-phrases-JB/`). Commit in each, then one call pushes them all:
 `script-supervisor-companion/scripts/push_both.sh <folder> <folder> …` → one line per folder: `personal ✓ · work ✓`. A ✗ goes in the close. Never edit or commit a folder in `zz-archives/` (the old `idocs26_for_work/resources/consoles-JB` lives there now).
+
+🪙 **Each skill is its own git repo.** Commit with `git -C <skill folder>` for each skill touched, never in skills-JB. *(2026-11-22, claude-skills: skills-JB holds only the logs and the README, so a commit there misses the skill.)*
 
 ## Skip at filing
 The expiry check, the after-filing colleague recap, the breakdown list, re-reading old logs for their layout. Do them only when Johno asks.
