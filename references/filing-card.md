@@ -24,6 +24,10 @@ SLC is built to catch what we learned, so every filing (and every update to a se
 - Updating a session log after filing (more work in the same chat) → run this step again for the new part.
 - Work shelf → ask "ok to push?" in the close.
 
+## 1c. 🚩 flags: only if there are any
+
+`grep -n "🚩"` the play logs touched this session. **None → skip this step, say nothing.** Each flag (written in the moment: back and forth 2+ times, Johno frustrated, a word read wrong) that holds beyond that one thing → one line in the right skill's `IMPROVEMENTS.md` (HCC for consoles, CD for how we direct), listed in the close's **I'll save**. No new file, no end-of-session interview. *(2026-12-04, MANULIFE2026: shot notes every session would cost what the Nov 22 cut saved; flags cost nothing when it all works.)*
+
 ## 2. The session log (one write)
 
 Print the PRE-FLIGHT line first (Bash echo, its own call; the hook needs it):
