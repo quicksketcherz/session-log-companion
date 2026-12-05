@@ -11,6 +11,7 @@ Writes the **session log** at the end of a work block, and **knowledge logs** on
 
 - **Words:** read the index `resources/terms-and-phrases-<initials>/README.md` in the person's main vault folder (Johno: `idocs26/resources/terms-and-phrases-JB/`), then only the topic file you need; make it if missing. A word we settle goes in its topic file the same turn.
 - **Replicator:** read `resources/replicator-<initials>/replicator-<initials>.md` (work: `idocs26_for_work/resources/replicator-for-work-JB/`) to find packets, templates, kits, looks and pages. "Save the pattern" adds a row; "replicate X" makes one from it.
+- **Session rituals:** `references/session-rituals.md` (the end of a session, the call sheet, carrying on, carry note). Moved here from the global `CLAUDE.md` on 2026-12-04.
 
 ## The rules that always hold
 
