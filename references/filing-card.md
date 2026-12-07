@@ -28,6 +28,10 @@ SLC is built to catch what we learned, so every filing (and every update to a se
 
 `grep -n "🚩"` the play logs touched this session. **None → skip this step, say nothing.** Each flag (written in the moment: back and forth 2+ times, Johno frustrated, a word read wrong) that holds beyond that one thing → one line in the right skill's `IMPROVEMENTS.md` (HCC for consoles, CD for how we direct), listed in the close's **I'll save**. No new file, no end-of-session interview. *(2026-12-04, MANULIFE2026: shot notes every session would cost what the Nov 22 cut saved; flags cost nothing when it all works.)*
 
+## 1d. A sketch session: the folder comes first
+
+Only when the session made or changed a project sketch. The log, the daily note and every file go in `PROJECT-SKETCHES-JB` (personal) or `PROJECT-SKETCHES-MLAB-JB` (work), **never `TD-SKETCHES26`** (closed, read-only history). He named the folder at the start → use it. He didn't → **before writing anything**, ask one question with two choices: ❓ PROJECT-SKETCHES-JB (personal) or PROJECT-SKETCHES-MLAB-JB (work)? Never guess, never take it from the last sketch. The rule: CD's `references/project-sketch.md` → *Where a sketch lives*. *(2026-12-06: Solstice Volley was filed in TD-SKETCHES26 and had to be moved.)*
+
 ## 2. The session log (one write)
 
 Print the PRE-FLIGHT line first (Bash echo, its own call; the hook needs it):

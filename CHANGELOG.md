@@ -21,6 +21,7 @@ History of this path, because it has moved twice: until 2026-09-06 it was a real
 ---
 
 ## ⚠️ Pending upload to claude.ai
+- 2026-12-06: `references/filing-card.md` step 1d: a sketch session files only in PROJECT-SKETCHES-JB or PROJECT-SKETCHES-MLAB-JB (TD-SKETCHES26 is closed); folder named at the start → use it, else one two-choice question before anything is written. Rule lives in CD's `project-sketch.md`.
 - 2026-12-04: `references/session-rituals.md` added (end of session, call sheet, carrying on, moved from the global CLAUDE.md).
 
 - 2026-12-02 — SLC kaizen (12 open → 1): the 7 copy-paste reference page ideas dropped to `zz-archives/said-no.md` (LC's palette page already does this job); the "still missing" to-do check before the closing question and 🪙 "each skill is its own git repo" folded into `references/filing-card.md`; old knowledge logs to the shelves and the `share:` label moved to `daily-notes/2026-12-02-0026-things-to-do-slc-builds-claude-skills.md`; DN + SLC packaging stays open. From claude-skills.
