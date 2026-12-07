@@ -49,7 +49,7 @@ This scopes what's realistic. A 10-minute session is different from an hour — 
 
 ### Step 3: Scan Recent Session Logs
 
-Read the last 5 session logs, newest first by filename. Look in the project's own `session-logs/` **and** in every `session-logs/` one folder down (a project like TD-SKETCHES26 keeps one per sketch: `ghost/`, `spider-web/`, `candle-flame/`). Pool them, then take the newest 5:
+Read the last 5 session logs, newest first by filename. Look in the project's own `session-logs/` **and** in every `session-logs/` one folder down (a project like PROJECT-SKETCHES-JB keeps one per sketch: `<sketch>/session-logs/`). Pool them, then take the newest 5:
 
 ```bash
 find session-logs */session-logs -maxdepth 1 -name "20[0-9][0-9]-*" 2>/dev/null \
