@@ -4,6 +4,10 @@ Like the camera report at wrap: one short sheet, not the whole binder. Read this
 
 **What it's for:** later, Johno asks "what did we do on X?" The agent greps the daily notes' `what we did` lines (one per session, the index), opens only that session log, then only the knowledge logs it links to. So the session log holds the story, and the daily note is a 5-line index card that points to it.
 
+## 0. "next session" in the ask → the prompt FIRST
+
+When the ask carries "next session", "next chat", "cont on the next", "carry the notes over" (with or without sl dn): **before any filing step**, give the 3-line next-chat prompt from `references/session-rituals.md` (lets work on · start from · first), one fence, `pbcopy`, 🟡 line. Then file, then point `start from:` at the log once it exists. *(2026-12-07, MANULIFE2026: "lets cont our notes to do on the next session. sl dn" was filed with no prompt; Johno: "why are you not giving me the prompt … cd come on. help me".)*
+
 ## 1. One step: the facts
 
 ```bash

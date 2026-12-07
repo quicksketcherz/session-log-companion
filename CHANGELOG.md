@@ -84,3 +84,4 @@ History of this path, because it has moved twice: until 2026-09-06 it was a real
 
 - 2026-11-22 — ticked off from IMPROVEMENTS (already done): "how it went" asks set out to vs what happened (filing card); log stamp from the jsonl's first user message (SKILL.md Step 1, filing_facts.py); the sl rewrites the call sheet (filing card step 3); 🪙 on token-saving lines (global CLAUDE.md); a reserved log name takes the jsonl stamp (SKILL.md Step 2). Merged the three missing-log lines into one.
 - 2026-11-22 — fixed the missing-log prompt (five times since 11-03): the rule in global CLAUDE.md now says never point `start from:` at a file not on disk; write the carry note and `ls` it before `pbcopy`. Moved the browser-tab item to HCVC.
+- 2026-12-07 · filing-card.md step 0: "next session" in the ask → the next-chat prompt first (MANULIFE2026)
