@@ -30,7 +30,7 @@ SLC is built to catch what we learned, so every filing (and every update to a se
 
 ## 1d. A sketch session: the folder comes first
 
-Only when the session made or changed a project sketch. The log, the daily note and every file go in `PROJECT-SKETCHES-JB` (personal) or `PROJECT-SKETCHES-MLAB-JB` (work), **never `TD-SKETCHES26`** (closed, read-only history). He named the folder at the start → use it. He didn't → **before writing anything**, ask one question with two choices: ❓ PROJECT-SKETCHES-JB (personal) or PROJECT-SKETCHES-MLAB-JB (work)? Never guess, never take it from the last sketch. The rule: CD's `references/project-sketch.md` → *Where a sketch lives*. *(2026-12-06: Solstice Volley was filed in TD-SKETCHES26 and had to be moved.)*
+Only when the session made or changed a project sketch. The log, the daily note and every file go in `PROJECT-SKETCHES-JB` (personal) or `PROJECT-SKETCHES-MLAB-JB` (work). He named the folder at the start → use it. He didn't → **before writing anything**, ask one question with two choices: ❓ PROJECT-SKETCHES-JB (personal) or PROJECT-SKETCHES-MLAB-JB (work)? Never guess, never take it from the last sketch. The rule: CD's `references/project-sketch.md` → *Where a sketch lives*. *(2026-12-06: Solstice Volley was filed in the wrong folder and had to be moved.)*
 
 ## 2. The session log (one write)
 
