@@ -22,6 +22,7 @@ History of this path, because it has moved twice: until 2026-09-06 it was a real
 
 ## ⚠️ Pending upload to claude.ai
 
+- 2026-12-10 · harness trim: `SKILL.md` 22.3k → 9.2k. Workflow 2 (knowledge logs) moved word for word to `references/knowledge-logs.md`; Workflow 4 steps to `references/ending-a-session.md`; short versions and the hard guards (pre-flight, template first, screenshots first) stay. Script check: 157 old lines, 0 lost.
 
 ---
 
