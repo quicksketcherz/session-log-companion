@@ -10,7 +10,7 @@ Writes the **session log** at the end of a work block, and **knowledge logs** on
 ## Before you start
 
 - **Words:** read the index `resources/terms-and-phrases-<initials>/README.md` in the person's main vault folder (Johno: `idocs26/resources/terms-and-phrases-JB/`), then only the topic file you need; make it if missing. A word we settle goes in its topic file the same turn.
-- **Replicator:** read `resources/replicator-<initials>/replicator-<initials>.md` (work: `idocs26_for_work/resources/replicator-for-work-JB/`) to find packets, templates, kits, looks and pages. "Save the pattern" adds a row; "replicate X" makes one from it.
+- **Workflow library** (was the workflow library): read `resources/workflow-library-<initials>/workflow-library-<initials>.md` (work: `idocs26_for_work/resources/workflow-library-for-work-JB/`) to find packets, templates, kits, looks and pages. "Save the pattern" adds a row; "replicate X" makes one from it.
 - **Session rituals:** `references/session-rituals.md` (the end of a session, the call sheet, carrying on, carry note). Moved here from the global `CLAUDE.md` on 2026-12-04.
 
 ## The rules that always hold
@@ -41,7 +41,7 @@ PRE-FLIGHT — template: read (N sections) · knowledge logs: asked/none · scre
 ---
 ## Workflow 2: Knowledge logs
 
-A knowledge log keeps **what we learned**: the gap, what works, why. (A thing we can make again is a **pattern**, and goes in the replicator.) **Read `references/knowledge-logs.md` before writing one** (when to write, the shelf, the index, the template, filing).
+A knowledge log keeps **what we learned**: the gap, what works, why. (A thing we can make again is a **pattern**, and goes in the workflow library.) **Read `references/knowledge-logs.md` before writing one** (when to write, the shelf, the index, the template, filing).
 
 The short version:
 - **Johno asks, or he engaged with it** (a follow-up, tried it, "that makes sense") → always a log. Moved on without engaging → your call, only if it ties to the project.
@@ -97,7 +97,7 @@ One chat covered two bodies of work that belong in two different folders, or he 
 - **TSC** — builds in TouchDesigner; its knowledge logs go on its own shelf.
 - **LC** — lays out in After Effects, Illustrator, Figma and decks.
 - **MGC** — gets the feels caught at sl time.
-- **SSC** (script-supervisor-companion) — checks every skill and the replicator, and runs the kaizens.
+- **SSC** (script-supervisor-companion) — checks every skill and the workflow library, and runs the kaizens.
 - **Review Companion** — tallies the hours DNC logged.
 
 ## Improving this skill — `IMPROVEMENTS.md`

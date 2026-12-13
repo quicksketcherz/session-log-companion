@@ -4,7 +4,7 @@
 
 ## Workflow 2: Knowledge logs
 
-A knowledge log keeps **what we learned**: the gap, what works, why. (A thing we can make again is a **pattern**, and goes in the replicator; a session often makes one of each, and they link to each other.)
+A knowledge log keeps **what we learned**: the gap, what works, why. (A thing we can make again is a **pattern**, and goes in the workflow library; a session often makes one of each, and they link to each other.)
 
 ### When to write one
 

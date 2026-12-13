@@ -38,7 +38,7 @@ Before anything else. Every screenshot Johno posted is pulled out, checked that 
 Also gather, for the closing message:
 - **Knowledge logs** by the rules in Workflow 2 → *When to write one*.
 - **Feels:** did this session teach a feel or a motion rule (a timing, ease, spring, hold, idle, loop or transition he liked, or called too fast)? Each one goes to MGC: a named feel into `library/feels.json`, a rule into `references/motion-design.md`. MGC only catches feels live, so the will-o-wisp feels sat unfound in a knowledge log until he asked (2026-10-14).
-- **Patterns:** anything built this session that another sketch or project could use (an ops panel, a test dummy pose, a template, a page), with where it would live and which kit packets it links to. Each becomes a replicator row on his yes.
+- **Patterns:** anything built this session that another sketch or project could use (an ops panel, a test dummy pose, a template, a page), with where it would live and which kit packets it links to. Each becomes a workflow library row on his yes.
 - **Stale patterns:** run `python3 ~/.claude/skills/script-supervisor-companion/scripts/check_patterns.py --quiet`. Each pattern it flags (its **Source:** files changed after its "checked" time) gets this session's changes written in and its "checked" time bumped, listed under **I'll save** with the README's size. Nothing changed for the pattern → just bump the time. A new pattern gets a **Source:** line. Johno, 2026-11-06: "i wish its automatic".
 - **Play logs:** for each thing worked on (a construct, a packet, a sketch, a model, a comp, a cue sheet, a draft), its `play-log-<thing>.md` (in a project or sketch: its `resources/`; a construct: its own folder) has this session's tries: tried → kept / dropped → why, newest on top. Missing → make it from `references/play-log-template.md`. A line that holds beyond that one thing is offered for the skill's gotchas or `IMPROVEMENTS.md`.
 - **Improvements:** what to change in how we work, each with its home (global `CLAUDE.md`, a project `CLAUDE.md`, a skill's conventions, or a skill's `IMPROVEMENTS.md`).
@@ -54,7 +54,7 @@ Also gather, for the closing message:
 
 "Anything else before I file?" is the fallback. Either way, work often keeps going after the sl; asking first saves patching the log three times (2026-10-17). His answer can be a whole reflection: it goes into the log.
 
-**Turn 2: one message with everything to approve** (his global `CLAUDE.md`, *End of every session*, has the shape: We made · Start · Stop · Continue · I'll save · Next time · I'm curious). Under **I'll save**, one line each, as your picks: each knowledge log and its shelf, each improvement and its home with the file's size, feels for MGC, patterns for the replicator, play-log lines, and (TD) the alert level with the scale shown. **One yes saves all** ("yoq" works). If he jams past it, go with the picks and say so in one line.
+**Turn 2: one message with everything to approve** (his global `CLAUDE.md`, *End of every session*, has the shape: We made · Start · Stop · Continue · I'll save · Next time · I'm curious). Under **I'll save**, one line each, as your picks: each knowledge log and its shelf, each improvement and its home with the file's size, feels for MGC, patterns for the workflow library, play-log lines, and (TD) the alert level with the scale shown. **One yes saves all** ("yoq" works). If he jams past it, go with the picks and say so in one line.
 
 The session log's own folder goes on a 🟢 line: "🟢 The session log goes in `td-project-templates-JB/session-logs/`."
 
@@ -71,7 +71,7 @@ The session log's own folder goes on a 🟢 line: "🟢 The session log goes in 
 **Required sections:**
 - **How the Session Went** (without DN): five short lines — set out to · what happened · why the gap · worked well · try next time (one change in how we work together, not a task). After Notes captured, before Decisions in force.
 - **Decisions in force**: just above Next Steps. The rules that still hold next time ("720 × 1280", "the build moves to `candle-flame/`"), one line each. "None new" if nothing was decided. Workflow 1 reads it, so the next chat doesn't re-argue it.
-- **Patterns**: what was saved to the replicator this session, or offered, one line each with its path. Leave it out when none.
+- **Patterns**: what was saved to the workflow library this session, or offered, one line each with its path. Leave it out when none.
 
 **Keep it concise:** "see notes:" instead of copying a knowledge log in; the why behind decisions, not only the what; the texture of how the work went. No header block (date, model, platform), no Applications Used table, no Knowledge Logs table, no "Session ended" line. Code in a log always says where it's used, what it does, and how it connects.
 
